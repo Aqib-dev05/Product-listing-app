@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>TechStore - Premium Electronics</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- Header -->
+    <header class="header">
+      <div class="container">
+        <div class="header-content">
+          <h1>TechStore</h1>
+          <p>Discover Premium Electronics & Gadgets</p>
+        </div>
+      </div>
+    </header>
+
+    <!-- Controls -->
+    <section class="controls">
+      <div class="container">
+        <div class="controls-wrapper">
+          <div class="search-container">
+            <span class="search-icon">🔍</span>
+            <input
+              type="text"
+              class="search-input"
+              placeholder="Search products..."
+              id="searchInput"
+            />
+          </div>
+
+          <div class="filters">
+            <select class="filter-select" id="categoryFilter">
+              <option value="">All Categories</option>
+              <option value="smartphones">Smartphones</option>
+              <option value="laptops">Laptops</option>
+              <option value="headphones">Headphones</option>
+              <option value="watches">Smart Watches</option>
+              <option value="tablets">Tablets</option>
+            </select>
+
+            <select class="filter-select" id="priceFilter">
+              <option value="">All Prices</option>
+              <option value="0-500">Under $500</option>
+              <option value="500-1000">$500 - $1000</option>
+              <option value="1000-2000">$1000 - $2000</option>
+              <option value="2000+">$2000+</option>
+            </select>
+
+            <select class="filter-select" id="sortFilter">
+              <option value="name">Sort by Name</option>
+              <option value="price-low">Price: Low to High</option>
+              <option value="price-high">Price: High to Low</option>
+              <option value="rating">Highest Rated</option>
+            </select>
+          </div>
+
+          <div class="view-toggles">
+            <button class="view-btn active" id="gridView">📱</button>
+            <button class="view-btn" id="listView">📋</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Product Stats -->
+    <section class="product-stats">
+      <div class="container">
+        <div class="stats-info">
+          <div class="stat-item">
+            <span>📦</span>
+            <span id="totalProducts">24 Products</span>
+          </div>
+          <div class="stat-item">
+            <span>👁️</span>
+            <span id="visibleProducts">24 Showing</span>
+          </div>
+          <div class="stat-item">
+            <span>⭐</span>
+            <span>Premium Quality</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Product Navigation -->
+    <section class="product-navigation">
+      <button class="nav-btn" id="prevBtn">⬅️ Previous</button>
+      <div class="current-product" id="currentProduct">Product 1 of 24</div>
+      <button class="nav-btn" id="nextBtn">Next ➡️</button>
+    </section>
+
+    <!-- Featured Product -->
+    <section class="featured-product">
+      <div class="container">
+        <div class="featured-content">
+          <h3>🔥 Deal of the Day</h3>
+          <p>iPhone 15 Pro Max - 50% OFF Limited Time Offer</p>
+          <button class="featured-btn">Shop Now</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Products Section -->
+    <section class="products-section">
+      <div class="container">
+        <div class="products-grid" id="productsGrid">
+          <!-- Products will be dynamically loaded here -->
+        </div>
+
+        <div class="loading" id="loadingState" style="display: none">
+          Loading amazing products...
+        </div>
+
+        <div class="no-products" id="noProductsState" style="display: none">
+          <h3>No products found</h3>
+          <p>Try adjusting your filters or search terms</p>
+        </div>
+      </div>
+    </section>
+
+    <script src="script.js"></script>
+  </body>
+</html>
